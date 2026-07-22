@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mariani — Conteúdo exclusivo</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap');
+    :root{--vinho:#6d183f;--texto:#21181e;--rosa:#f4e6e9}
+    *{box-sizing:border-box}body{margin:0;font-family:'DM Sans',sans-serif;color:var(--texto);background:#fffdfb}
+    header,section,footer{max-width:1100px;margin:auto;padding:24px}
+    header{height:86px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font:700 30px 'Playfair Display'}.logo span,em,small{color:var(--vinho)}
+    nav{display:flex;gap:25px}nav a{text-decoration:none;color:var(--texto);font-size:14px}
+    .botao{display:inline-block;background:var(--vinho);color:#fff;text-decoration:none;border-radius:30px;padding:13px 21px;font-weight:600;font-size:14px}
+    .hero{min-height:530px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:45px}
+    h1,h2{font:600 clamp(42px,6vw,72px)/1.02 'Playfair Display';letter-spacing:-2px;margin:15px 0}
+    p{line-height:1.7;color:#6c5e65}.destaque{font-size:11px;letter-spacing:2px;font-weight:bold}
+    .arte{height:360px;display:grid;place-items:center}.circulo{width:330px;height:330px;border-radius:50%;background:#f0dce1;position:absolute}
+    .cartao{z-index:1;width:220px;height:300px;border-radius:110px 110px 15px 15px;background:linear-gradient(145deg,#e9bdc6,#8a264d,#321326);box-shadow:28px 22px 0 #be788d;color:#fff;padding:220px 25px 0;font:28px/1 'Playfair Display';transform:rotate(-7deg)}
+    .numeros{max-width:none;background:var(--vinho);color:#fff;display:flex;justify-content:center;gap:90px;text-align:center;padding:25px}
+    .numeros strong{display:block;font:600 28px 'Playfair Display'}
+    .conteudo{padding:100px 24px}.recursos{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:45px}
+    article{border-top:1px solid #ddd;padding-top:20px}h3{font:600 24px 'Playfair Display'}
+    .criadores{max-width:none;background:var(--rosa);padding:85px max(24px,calc((100% - 1100px)/2))}
+    .seguro{text-align:center;padding:90px 24px}.seguro p{margin:auto;max-width:560px}
+    footer{text-align:center;border-top:1px solid #eee;font-size:12px;color:#7b6c73}
+    @media(max-width:700px){nav{display:none}.hero{grid-template-columns:1fr}.arte{transform:scale(.8)}.numeros{gap:15px}.recursos{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">mariani<span>.</span></div>
+    <nav><a href="#como">Como funciona</a><a href="#criadores">Criadores</a><a href="#seguranca">Segurança</a></nav>
+    <a class="botao" href="mailto:contato@mariani.com">Entrar</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <small class="destaque">EXCLUSIVO. AUTÊNTICO. SEU.</small>
+        <h1>Conteúdo que aproxima <em>você</em> de quem inspira.</h1>
+        <p>Conheça criadores, acompanhe bastidores e tenha acesso a experiências exclusivas em um espaço feito para conexões reais.</p>
+        <a class="botao" href="mailto:contato@mariani.com">Começar agora →</a>
+        <p><small>Acesso restrito a maiores de 18 anos.</small></p>
+      </div>
+      <div class="arte"><div class="circulo"></div><div class="cartao">conteúdo<br><em>sem filtros</em></div></div>
+    </section>
+
+    <section class="numeros">
+      <div><strong>+10 mil</strong>criadores independentes</div>
+      <div><strong>100%</strong>controle para você</div>
+      <div><strong>24/7</strong>suporte humano</div>
+    </section>
+
+    <section id="como" class="conteudo">
+      <small class="destaque">DO SEU JEITO</small>
+      <h2>Uma experiência que é <em>só sua.</em></h2>
+      <div class="recursos">
+        <article>✦<h3>Exclusividade</h3><p>Assine seus perfis favoritos e receba conteúdos pensados para sua comunidade.</p></article>
+        <article>♡<h3>Conexão real</h3><p>Interaja diretamente com criadores em uma comunidade respeitosa.</p></article>
+        <article>◌<h3>No seu ritmo</h3><p>Você escolhe quem acompanhar e como viver cada experiência.</p></article>
+      </div>
+    </section>
+
+    <section id="criadores" class="criadores">
+      <small class="destaque">PARA QUEM CRIA</small>
+      <h2>Transforme sua autenticidade em <em>liberdade.</em></h2>
+      <p>Ferramentas para construir sua comunidade, definir assinaturas e criar no seu próprio ritmo.</p>
+      <a class="botao" href="mailto:contato@mariani.com">Quero criar na Mariani →</a>
+    </section>
+
+    <section id="seguranca" class="seguro">
+      <small class="destaque">PRIVACIDADE EM PRIMEIRO LUGAR</small>
+      <h2>Seu espaço, protegido.</h2>
+      <p>Verificação de idade, pagamentos seguros e ferramentas de privacidade para que você aproveite cada momento com tranquilidade.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Mariani. Feito para maiores de 18 anos.</footer>
+</body>
+</html>
